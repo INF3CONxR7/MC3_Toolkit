@@ -15,11 +15,11 @@
 
 ## Qui s’occupe de tes données
 
-MC3 Toolkit est un projet perso, pas une entreprise. Le responsable (celui qui décide ce qu’on fait de tes données) est **INF3CONxR7, développeur de MC3 Toolkit**. Ici, « je » c’est moi, et « tu » c’est toi.
+MC3 Toolkit est un projet perso, pas une entreprise. Le responsable (celui qui décide ce qu’on fait de tes données) est **INF3C7ONxR7, développeur de MC3 Toolkit**. Ici, « je » c’est moi, et « tu » c’est toi.
 
 Pour me contacter :
 
-- en message privé à INF3CONxR7 sur le serveur Discord : <https://discord.gg/TbFYvqsh5z> (pour tout ce qui est perso, jamais dans un salon public) ;
+- en message privé à INF3C7ONxR7 sur le serveur Discord : <https://discord.gg/TbFYvqsh5z> (pour tout ce qui est perso, jamais dans un salon public) ;
 - le dépôt GitHub : <https://github.com/INF3CONxR7/MC3_Toolkit> (les issues sont publiques : n’y mets aucune info perso).
 
 ## 1. Sans compte
@@ -158,7 +158,7 @@ Avec le RGPD, tu as le droit d’accéder à tes données, de les corriger, de l
 
 **Toi-même, dans l’appli** : modifier ton pseudo, ta bio, ta photo et ton mot de passe ; lier ou délier Discord ; modifier ou supprimer tes messages ; couper presque toutes les fonctions automatiques.
 
-**En me le demandant** en message privé à INF3CONxR7 sur le serveur Discord (jamais dans un salon public) :
+**En me le demandant** en message privé à INF3C7ONxR7 sur le serveur Discord (jamais dans un salon public) :
 
 - **supprimer ton compte** : il n’y a pas de bouton dans l’appli, alors je le fais à la main dans Supabase. Ton profil, tes messages et tes signalements partent avec lui. Ta photo et tes fichiers joints sont stockés à part : je les supprime séparément ;
 - recevoir une copie de tes données (il n’y a pas d’export dans l’appli) ;
@@ -197,11 +197,11 @@ Si cette politique change, la date en haut change aussi, et l’historique reste
 
 ## Who is responsible
 
-MC3 Toolkit is a hobby project, not a company. The person responsible (who decides what is done with your data) is **INF3CONxR7, developer of MC3 Toolkit**. Here, “I” means me and “you” means you.
+MC3 Toolkit is a hobby project, not a company. The person responsible (who decides what is done with your data) is **INF3C7ONxR7, developer of MC3 Toolkit**. Here, “I” means me and “you” means you.
 
 To contact me:
 
-- by private message to INF3CONxR7 on the Discord server: <https://discord.gg/TbFYvqsh5z> (for anything personal, never in a public channel);
+- by private message to INF3C7ONxR7 on the Discord server: <https://discord.gg/TbFYvqsh5z> (for anything personal, never in a public channel);
 - the GitHub repository: <https://github.com/INF3CONxR7/MC3_Toolkit> (issues are public: don’t post personal information there).
 
 ## 1. Without an account
