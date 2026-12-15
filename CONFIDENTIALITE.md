@@ -340,7 +340,7 @@ Under the GDPR, you have the right to access your data, correct it, have it dele
 
 **Yourself, in the app**: change your username, bio, photo and password; link or unlink Discord; edit or delete your messages; turn off almost all automatic features.
 
-**By asking me** in a private message to INF3CONxR7 on the Discord server (never in a public channel):
+**By asking me** in a private message to INF3C7ONxR7 on the Discord server (never in a public channel):
 
 - **deleting your account**: there is no button in the app, so I do it by hand in Supabase. Your profile, your messages and your reports go with it. Your photo and your attachments are stored separately: I delete them separately;
 - getting a copy of your data (there is no export in the app);
